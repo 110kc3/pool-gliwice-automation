@@ -223,7 +223,7 @@
             "Środa": "5x50m, 1x25m i wypł",
             "Czwartek": "3x50m, 1x25m i wypł",
             "Piątek": "3x50m, 1x25m i wypł",
-            "Sobota": "4x50m, 1x25m i wypł",
+            "Sobota": "9x50m, 1x25m i wypł",
             "Niedziela": "9x50m, 1x25m i wypł"
         }
     },
@@ -235,7 +235,7 @@
             "Środa": "5x50m, 1x25m i wypł",
             "Czwartek": "3x50m, 1x25m i wypł",
             "Piątek": "3x50m, 1x25m i wypł",
-            "Sobota": "4x50m, 1x25m i wypł",
+            "Sobota": "9x50m, 1x25m i wypł",
             "Niedziela": "9x50m, 1x25m i wypł"
         }
     },
@@ -247,7 +247,7 @@
             "Środa": "5x50m, 1x25m i wypł",
             "Czwartek": "6x50m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
-            "Sobota": "4x50m, 1x25m i wypł",
+            "Sobota": "9x50m, 1x25m i wypł",
             "Niedziela": "9x50m, 1x25m i wypł"
         }
     },
@@ -259,7 +259,7 @@
             "Środa": "5x50m, 1x25m i wypł",
             "Czwartek": "6x50m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
-            "Sobota": "4x50m, 1x25m i wypł",
+            "Sobota": "9x50m, 1x25m i wypł",
             "Niedziela": "9x50m, 1x25m i wypł"
         }
     },
@@ -271,7 +271,7 @@
             "Środa": "5x50m, 1x25m i wypł",
             "Czwartek": "6x50m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
-            "Sobota": "4x50m, 1x25m i wypł",
+            "Sobota": "8x50m, 1x25m i wypł",
             "Niedziela": "9x50m, 1x25m i wypł"
         }
     },
@@ -283,7 +283,7 @@
             "Środa": "5x50m, 1x25m i wypł",
             "Czwartek": "6x50m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
-            "Sobota": "4x50m, 1x25m i wypł",
+            "Sobota": "8x50m, 1x25m i wypł",
             "Niedziela": "9x50m, 1x25m i wypł"
         }
     },
@@ -295,7 +295,7 @@
             "Środa": "9x50m, 1x25m i wypł",
             "Czwartek": "5x50m, 1x25m i wypł",
             "Piątek": "5x50m, 1x25m i wypł",
-            "Sobota": "4x50m, 1x25m i wypł",
+            "Sobota": "8x50m, 1x25m i wypł",
             "Niedziela": "9x50m, 1x25m i wypł"
         }
     },
@@ -307,7 +307,7 @@
             "Środa": "9x50m, 1x25m i wypł",
             "Czwartek": "5x50m, 1x25m i wypł",
             "Piątek": "5x50m, 1x25m i wypł",
-            "Sobota": "4x50m, 1x25m i wypł",
+            "Sobota": "8x50m, 1x25m i wypł",
             "Niedziela": "9x50m, 1x25m i wypł"
         }
     },
@@ -319,7 +319,7 @@
             "Środa": "9x50m, 1x25m i wypł",
             "Czwartek": "5x50m, 1x25m i wypł",
             "Piątek": "5x50m, 1x25m i wypł",
-            "Sobota": "4x50m, 1x25m i wypł",
+            "Sobota": "8x50m, 1x25m i wypł",
             "Niedziela": "9x50m, 1x25m i wypł"
         }
     },
@@ -331,7 +331,7 @@
             "Środa": "9x50m, 1x25m i wypł",
             "Czwartek": "5x50m, 1x25m i wypł",
             "Piątek": "5x50m, 1x25m i wypł",
-            "Sobota": "4x50m, 1x25m i wypł",
+            "Sobota": "8x50m, 1x25m i wypł",
             "Niedziela": "9x50m, 1x25m i wypł"
         }
     },
@@ -343,7 +343,7 @@
             "Środa": "3x50m, 1x25m i wypł",
             "Czwartek": "5x50m, 1x25m i wypł",
             "Piątek": "9x50m, 1x25m i wypł",
-            "Sobota": "4x50m, 1x25m i wypł",
+            "Sobota": "9x50m, 1x25m i wypł",
             "Niedziela": "9x50m, 1x25m i wypł"
         }
     },
@@ -355,7 +355,7 @@
             "Środa": "3x50m, 1x25m i wypł",
             "Czwartek": "5x50m, 1x25m i wypł",
             "Piątek": "9x50m, 1x25m i wypł",
-            "Sobota": "4x50m, 1x25m i wypł",
+            "Sobota": "9x50m, 1x25m i wypł",
             "Niedziela": "9x50m, 1x25m i wypł"
         }
     },
@@ -440,7 +440,7 @@
             "Czwartek": "6x50m, 1x25m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "0"
         }
     },
     {
@@ -452,7 +452,7 @@
             "Czwartek": "6x50m, 1x25m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "0"
         }
     },
     {
@@ -464,7 +464,7 @@
             "Czwartek": "6x50m, 1x25m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "0"
         }
     },
     {
@@ -476,7 +476,7 @@
             "Czwartek": "6x50m, 1x25m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "0"
         }
     },
     {
@@ -488,7 +488,7 @@
             "Czwartek": "6x50m, 1x25m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "0"
         }
     },
     {
@@ -500,7 +500,7 @@
             "Czwartek": "2x50m, 1x25m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "0"
         }
     },
     {
@@ -512,7 +512,7 @@
             "Czwartek": "5x50m, 1x25m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "10x25m i wypł"
         }
     },
     {
@@ -524,7 +524,7 @@
             "Czwartek": "5x50m, 1x25m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "10x25m i wypł"
         }
     },
     {
@@ -536,7 +536,7 @@
             "Czwartek": "3x50m i wypł",
             "Piątek": "2x50m, 1x25m",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "10x25m i wypł"
         }
     },
     {
@@ -548,7 +548,7 @@
             "Czwartek": "3x50m i wypł",
             "Piątek": "2x50m, 1x25m",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "10x25m i wypł"
         }
     },
     {
@@ -560,7 +560,7 @@
             "Czwartek": "6x50m i wypł",
             "Piątek": "2x50m, 1x25m",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "10x25m i wypł"
         }
     },
     {
@@ -572,175 +572,175 @@
             "Czwartek": "6x50m i wypł",
             "Piątek": "2x50m, 1x25m",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "10x25m i wypł"
         }
     },
     {
         "time": "18:00",
         "days": {
             "Poniedziałek": "4x50m",
-            "Wtorek": "6x50m i wypł",
+            "Wtorek": "5x50m i wypł",
             "Środa": "7x50m i wypł",
             "Czwartek": "8x50m, 1x25m",
             "Piątek": "7x50m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "10x25m i wypł"
         }
     },
     {
         "time": "18:15",
         "days": {
             "Poniedziałek": "4x50m",
-            "Wtorek": "6x50m i wypł",
+            "Wtorek": "5x50m i wypł",
             "Środa": "7x50m i wypł",
             "Czwartek": "8x50m, 1x25m",
             "Piątek": "7x50m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "10x25m i wypł"
         }
     },
     {
         "time": "18:30",
         "days": {
             "Poniedziałek": "4x50m",
-            "Wtorek": "6x50m i wypł",
+            "Wtorek": "5x50m i wypł",
             "Środa": "7x50m i wypł",
             "Czwartek": "8x50m, 1x25m",
             "Piątek": "7x50m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "10x25m i wypł"
         }
     },
     {
         "time": "18:45",
         "days": {
             "Poniedziałek": "4x50m",
-            "Wtorek": "6x50m i wypł",
+            "Wtorek": "5x50m i wypł",
             "Środa": "7x50m i wypł",
             "Czwartek": "8x50m, 1x25m",
             "Piątek": "7x50m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "10x25m i wypł"
         }
     },
     {
         "time": "19:00",
         "days": {
             "Poniedziałek": "3x50m, 1x25m i wypł",
-            "Wtorek": "9x50m i wypł",
+            "Wtorek": "7x50m i wypł",
             "Środa": "6x50m, 1x25m i wypł",
             "Czwartek": "7x50m, 1x25m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "19x25m i wypł"
         }
     },
     {
         "time": "19:15",
         "days": {
             "Poniedziałek": "3x50m, 1x25m i wypł",
-            "Wtorek": "9x50m i wypł",
+            "Wtorek": "7x50m i wypł",
             "Środa": "6x50m, 1x25m i wypł",
             "Czwartek": "7x50m, 1x25m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "19x25m i wypł"
         }
     },
     {
         "time": "19:30",
         "days": {
             "Poniedziałek": "3x50m, 1x25m i wypł",
-            "Wtorek": "9x50m i wypł",
+            "Wtorek": "8x50m i wypł",
             "Środa": "6x50m, 1x25m i wypł",
             "Czwartek": "7x50m, 1x25m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "19x25m i wypł"
         }
     },
     {
         "time": "19:45",
         "days": {
             "Poniedziałek": "3x50m, 1x25m i wypł",
-            "Wtorek": "9x50m i wypł",
+            "Wtorek": "8x50m i wypł",
             "Środa": "6x50m, 1x25m i wypł",
             "Czwartek": "7x50m, 1x25m i wypł",
             "Piątek": "6x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "19x25m i wypł"
         }
     },
     {
         "time": "20:00",
         "days": {
-            "Poniedziałek": "8x50m, 1x25m i wypł",
+            "Poniedziałek": "7x50m, 1x25m i wypł",
             "Wtorek": "9x50m, 1x25m i wypł",
             "Środa": "8x50m, 1x25m i wypł",
             "Czwartek": "9x50m, 1x25m i wypł",
             "Piątek": "9x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "19x25m i wypł"
         }
     },
     {
         "time": "20:15",
         "days": {
-            "Poniedziałek": "8x50m, 1x25m i wypł",
+            "Poniedziałek": "7x50m, 1x25m i wypł",
             "Wtorek": "9x50m, 1x25m i wypł",
             "Środa": "8x50m, 1x25m i wypł",
             "Czwartek": "9x50m, 1x25m i wypł",
             "Piątek": "9x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "19x25m i wypł"
         }
     },
     {
         "time": "20:30",
         "days": {
-            "Poniedziałek": "8x50m, 1x25m i wypł",
+            "Poniedziałek": "7x50m, 1x25m i wypł",
             "Wtorek": "9x50m, 1x25m i wypł",
             "Środa": "8x50m, 1x25m i wypł",
             "Czwartek": "9x50m, 1x25m i wypł",
             "Piątek": "9x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "19x25m i wypł"
         }
     },
     {
         "time": "20:45",
         "days": {
-            "Poniedziałek": "8x50m, 1x25m i wypł",
+            "Poniedziałek": "7x50m, 1x25m i wypł",
             "Wtorek": "9x50m, 1x25m i wypł",
             "Środa": "8x50m, 1x25m i wypł",
             "Czwartek": "9x50m, 1x25m i wypł",
             "Piątek": "9x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "19x25m i wypł"
         }
     },
     {
         "time": "21:00",
         "days": {
-            "Poniedziałek": "9x50m, 1x25m i wypł",
+            "Poniedziałek": "8x50m, 1x25m i wypł",
             "Wtorek": "9x50m, 1x25m i wypł",
             "Środa": "9x50m, 1x25m i wypł",
             "Czwartek": "9x50m, 1x25m i wypł",
             "Piątek": "9x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "19x25m i wypł"
         }
     },
     {
         "time": "21:15",
         "days": {
-            "Poniedziałek": "9x50m, 1x25m i wypł",
+            "Poniedziałek": "8x50m, 1x25m i wypł",
             "Wtorek": "9x50m, 1x25m i wypł",
             "Środa": "9x50m, 1x25m i wypł",
             "Czwartek": "9x50m, 1x25m i wypł",
             "Piątek": "9x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "19x25m i wypł"
         }
     },
     {
@@ -752,7 +752,7 @@
             "Czwartek": "9x50m, 1x25m i wypł",
             "Piątek": "9x50m, 1x25m i wypł",
             "Sobota": "9x50m, 1x25m i wypł",
-            "Niedziela": "9x50m, 1x25m i wypł"
+            "Niedziela": "19x25m i wypł"
         }
     },
     {

@@ -242,49 +242,49 @@
     {
         "time": "11:00",
         "days": {
-            "Poniedziałek": "Nieczynne/ nauka pływania",
-            "Wtorek": "Nieczynne/ nauka pływania",
+            "Poniedziałek": "dostępna",
+            "Wtorek": null,
             "Środa": "Nieczynne/ nauka pływania",
             "Czwartek": "Nieczynne/ nauka pływania",
             "Piątek": "Nieczynne/ nauka pływania",
-            "Sobota": "III Tory zajęte",
-            "Niedziela": "dostępna"
+            "Sobota": "Nieczynne/ nauka pływania",
+            "Niedziela": "III Tory zajęte"
         }
     },
     {
         "time": "11:15",
         "days": {
-            "Poniedziałek": "Nieczynne/ nauka pływania",
-            "Wtorek": "Nieczynne/ nauka pływania",
+            "Poniedziałek": "dostępna",
+            "Wtorek": null,
             "Środa": "Nieczynne/ nauka pływania",
             "Czwartek": "Nieczynne/ nauka pływania",
             "Piątek": "Nieczynne/ nauka pływania",
-            "Sobota": "III Tory zajęte",
-            "Niedziela": "dostępna"
+            "Sobota": "Nieczynne/ nauka pływania",
+            "Niedziela": "III Tory zajęte"
         }
     },
     {
         "time": "11:30",
         "days": {
-            "Poniedziałek": "Nieczynne/ nauka pływania",
-            "Wtorek": "Nieczynne/ nauka pływania",
+            "Poniedziałek": "dostępna",
+            "Wtorek": null,
             "Środa": "Nieczynne/ nauka pływania",
             "Czwartek": "Nieczynne/ nauka pływania",
             "Piątek": "Nieczynne/ nauka pływania",
-            "Sobota": "III Tory zajęte",
-            "Niedziela": "dostępna"
+            "Sobota": "Nieczynne/ nauka pływania",
+            "Niedziela": "III Tory zajęte"
         }
     },
     {
         "time": "11:45",
         "days": {
-            "Poniedziałek": "Nieczynne/ nauka pływania",
-            "Wtorek": "Nieczynne/ nauka pływania",
+            "Poniedziałek": "dostępna",
+            "Wtorek": null,
             "Środa": "Nieczynne/ nauka pływania",
             "Czwartek": "Nieczynne/ nauka pływania",
             "Piątek": "Nieczynne/ nauka pływania",
-            "Sobota": "III Tory zajęte",
-            "Niedziela": "dostępna"
+            "Sobota": "Nieczynne/ nauka pływania",
+            "Niedziela": "III Tory zajęte"
         }
     },
     {
@@ -293,8 +293,8 @@
             "Poniedziałek": "Nieczynne/ nauka pływania",
             "Wtorek": "Nieczynne/ nauka pływania",
             "Środa": "Nieczynne/ nauka pływania",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "Nieczynne/ nauka pływania",
+            "Piątek": "Nieczynne/ nauka pływania",
             "Sobota": "III Tory zajęte",
             "Niedziela": "dostępna"
         }
@@ -305,8 +305,8 @@
             "Poniedziałek": "Nieczynne/ nauka pływania",
             "Wtorek": "Nieczynne/ nauka pływania",
             "Środa": "Nieczynne/ nauka pływania",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "Nieczynne/ nauka pływania",
+            "Piątek": "Nieczynne/ nauka pływania",
             "Sobota": "III Tory zajęte",
             "Niedziela": "dostępna"
         }
@@ -317,8 +317,8 @@
             "Poniedziałek": "Nieczynne/ nauka pływania",
             "Wtorek": "Nieczynne/ nauka pływania",
             "Środa": "Nieczynne/ nauka pływania",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "Nieczynne/ nauka pływania",
+            "Piątek": "Nieczynne/ nauka pływania",
             "Sobota": "III Tory zajęte",
             "Niedziela": "dostępna"
         }
@@ -329,8 +329,8 @@
             "Poniedziałek": "Nieczynne/ nauka pływania",
             "Wtorek": "Nieczynne/ nauka pływania",
             "Środa": "Nieczynne/ nauka pływania",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "Nieczynne/ nauka pływania",
+            "Piątek": "Nieczynne/ nauka pływania",
             "Sobota": "III Tory zajęte",
             "Niedziela": "dostępna"
         }
@@ -342,7 +342,7 @@
             "Wtorek": "Nieczynne/ nauka pływania",
             "Środa": "Nieczynne/ nauka pływania",
             "Czwartek": "Nieczynne/ nauka pływania",
-            "Piątek": "dostępna",
+            "Piątek": "Nieczynne/ nauka pływania",
             "Sobota": "III Tory zajęte",
             "Niedziela": "dostępna"
         }
@@ -354,7 +354,7 @@
             "Wtorek": "Nieczynne/ nauka pływania",
             "Środa": "Nieczynne/ nauka pływania",
             "Czwartek": "Nieczynne/ nauka pływania",
-            "Piątek": "dostępna",
+            "Piątek": "Nieczynne/ nauka pływania",
             "Sobota": "III Tory zajęte",
             "Niedziela": "dostępna"
         }
@@ -366,7 +366,7 @@
             "Wtorek": "Nieczynne/ nauka pływania",
             "Środa": "Nieczynne/ nauka pływania",
             "Czwartek": "Nieczynne/ nauka pływania",
-            "Piątek": "dostępna",
+            "Piątek": "Nieczynne/ nauka pływania",
             "Sobota": "III Tory zajęte",
             "Niedziela": "dostępna"
         }
@@ -378,7 +378,7 @@
             "Wtorek": "Nieczynne/ nauka pływania",
             "Środa": "Nieczynne/ nauka pływania",
             "Czwartek": "Nieczynne/ nauka pływania",
-            "Piątek": "dostępna",
+            "Piątek": "Nieczynne/ nauka pływania",
             "Sobota": "III Tory zajęte",
             "Niedziela": "dostępna"
         }
@@ -436,9 +436,9 @@
         "days": {
             "Poniedziałek": "I Tor zajęty",
             "Wtorek": "I Tor zajęty",
-            "Środa": "dostępna",
+            "Środa": "I Tor zajęty",
             "Czwartek": "I Tor zajęty",
-            "Piątek": "dostępna",
+            "Piątek": "I Tor zajęty",
             "Sobota": "III Tory zajęte",
             "Niedziela": "dostępna"
         }
@@ -448,9 +448,9 @@
         "days": {
             "Poniedziałek": "I Tor zajęty",
             "Wtorek": "I Tor zajęty",
-            "Środa": "dostępna",
+            "Środa": "I Tor zajęty",
             "Czwartek": "I Tor zajęty",
-            "Piątek": "dostępna",
+            "Piątek": "I Tor zajęty",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -460,9 +460,9 @@
         "days": {
             "Poniedziałek": "I Tor zajęty",
             "Wtorek": "I Tor zajęty",
-            "Środa": "dostępna",
+            "Środa": "I Tor zajęty",
             "Czwartek": "I Tor zajęty",
-            "Piątek": "dostępna",
+            "Piątek": "I Tor zajęty",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -472,9 +472,9 @@
         "days": {
             "Poniedziałek": "I Tor zajęty",
             "Wtorek": "I Tor zajęty",
-            "Środa": "dostępna",
+            "Środa": "I Tor zajęty",
             "Czwartek": "I Tor zajęty",
-            "Piątek": "dostępna",
+            "Piątek": "I Tor zajęty",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
