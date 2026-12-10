@@ -2341,8 +2341,8 @@
    "Sobota": "12.12.2026",
    "Niedziela": "13.12.2026"
   },
-  "lastUpdated": "2026-12-10T05:43:18.510433+00:00",
-  "lastUpdatedPl": "10.12.2026, 06:43",
+  "lastUpdated": "2026-12-10T18:16:51.725301+00:00",
+  "lastUpdatedPl": "10.12.2026, 19:16",
   "sourcePdf": "mewa.pdf"
  },
  {
@@ -7495,8 +7495,8 @@
    "Sobota": "12.12.2026",
    "Niedziela": "13.12.2026"
   },
-  "lastUpdated": "2026-12-10T05:43:18.510433+00:00",
-  "lastUpdatedPl": "10.12.2026, 06:43",
+  "lastUpdated": "2026-12-10T18:16:51.725301+00:00",
+  "lastUpdatedPl": "10.12.2026, 19:16",
   "sourcePdf": "delfin.pdf",
   "upcomingWeekRange": "14.12.2026 – 20.12.2026"
  },
@@ -11030,6 +11030,3534 @@
     "date": "13.12.2026",
     "totalLanes": 20,
     "laneLength": "25m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "06:00",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "06:00",
+    "availableLanes": "18x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "06:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "06:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "06:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "06:00",
+    "availableLanes": "Pływalnia czynna od 8:00",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "06:00",
+    "availableLanes": "Pływalnia czynna od 8:00",
+    "date": "20.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "06:15",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "06:15",
+    "availableLanes": "18x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "06:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "06:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "06:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "06:30",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "06:30",
+    "availableLanes": "18x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "06:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "06:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "06:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "06:45",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "06:45",
+    "availableLanes": "18x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "06:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "06:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "06:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "07:00",
+    "availableLanes": "10x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "07:00",
+    "availableLanes": "12x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "07:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "07:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "07:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "07:15",
+    "availableLanes": "10x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "07:15",
+    "availableLanes": "12x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "07:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "07:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "07:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "07:30",
+    "availableLanes": "10x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "07:30",
+    "availableLanes": "12x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "07:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "07:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "07:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "07:45",
+    "availableLanes": "10x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "07:45",
+    "availableLanes": "12x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "07:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "07:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "07:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "08:00",
+    "availableLanes": "10x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "08:00",
+    "availableLanes": "8x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "08:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "08:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "08:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "08:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "08:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "08:15",
+    "availableLanes": "10x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "08:15",
+    "availableLanes": "8x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "08:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "08:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "08:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "08:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "08:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "08:30",
+    "availableLanes": "10x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "08:30",
+    "availableLanes": "8x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "08:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "08:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "08:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "08:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "08:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "08:45",
+    "availableLanes": "10x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "08:45",
+    "availableLanes": "8x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "08:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "08:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "08:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "08:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "08:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "09:00",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "09:00",
+    "availableLanes": "16x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "09:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "09:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "09:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "09:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "09:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "09:15",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "09:15",
+    "availableLanes": "16x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "09:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "09:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "09:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "09:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "09:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "09:30",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "09:30",
+    "availableLanes": "16x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "09:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "09:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "09:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "09:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "09:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "09:45",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "09:45",
+    "availableLanes": "16x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "09:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "09:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "09:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "09:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "09:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "10:00",
+    "availableLanes": "12x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "10:00",
+    "availableLanes": "11x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "10:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "10:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "10:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "10:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "10:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "10:15",
+    "availableLanes": "12x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "10:15",
+    "availableLanes": "11x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "10:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "10:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "10:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "10:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "10:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "10:30",
+    "availableLanes": "12x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "10:30",
+    "availableLanes": "11x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "10:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "10:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "10:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "10:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "10:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "10:45",
+    "availableLanes": "12x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "10:45",
+    "availableLanes": "11x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "10:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "10:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "10:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "10:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "10:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "11:00",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "11:00",
+    "availableLanes": "8x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "11:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "11:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "11:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "11:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "11:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "11:15",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "11:15",
+    "availableLanes": "8x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "11:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "11:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "11:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "11:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "11:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "11:30",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "11:30",
+    "availableLanes": "8x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "11:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "11:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "11:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "11:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "11:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "11:45",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "11:45",
+    "availableLanes": "8x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "11:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "11:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "11:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "11:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "11:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "12:00",
+    "availableLanes": "12x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "12:00",
+    "availableLanes": "18x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "12:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "12:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "12:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "12:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "12:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "12:15",
+    "availableLanes": "12x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "12:15",
+    "availableLanes": "18x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "12:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "12:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "12:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "12:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "12:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "12:30",
+    "availableLanes": "12x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "12:30",
+    "availableLanes": "18x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "12:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "12:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "12:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "12:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "12:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "12:45",
+    "availableLanes": "12x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "12:45",
+    "availableLanes": "18x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "12:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "12:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "12:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "12:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "12:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "13:00",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "13:00",
+    "availableLanes": "12x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "13:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "13:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "13:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "13:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "13:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "13:15",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "13:15",
+    "availableLanes": "12x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "13:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "13:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "13:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "13:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "13:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "13:30",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "13:30",
+    "availableLanes": "12x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "13:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "13:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "13:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "13:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "13:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "13:45",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "13:45",
+    "availableLanes": "12x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "13:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "13:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "13:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "13:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "13:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "14:00",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "14:00",
+    "availableLanes": "20x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "14:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "14:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "14:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "14:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "14:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "14:15",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "14:15",
+    "availableLanes": "20x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "14:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "14:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "14:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "14:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "14:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "14:30",
+    "availableLanes": "14x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "14:30",
+    "availableLanes": "10x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "14:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "14:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "14:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "14:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "14:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "14:45",
+    "availableLanes": "14x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "14:45",
+    "availableLanes": "10x25m",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "14:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "14:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "14:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "14:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "14:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "15:00",
+    "availableLanes": "14x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "15:00",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "15:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "15:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "15:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "15:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "15:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "15:15",
+    "availableLanes": "14x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "15:15",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "15:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "15:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "15:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "15:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "15:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "15:30",
+    "availableLanes": "14x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "15:30",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "15:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "15:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "15:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "15:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "15:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "15:45",
+    "availableLanes": "14x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "15:45",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "15:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "15:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "15:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "15:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "15:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "16:00",
+    "availableLanes": "14x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "16:00",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "16:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "16:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "16:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "16:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "16:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "16:15",
+    "availableLanes": "6x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "16:15",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "16:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "16:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "16:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "16:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "16:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "16:30",
+    "availableLanes": "12x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "16:30",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "16:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "16:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "16:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "16:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "16:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "16:45",
+    "availableLanes": "12x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "16:45",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "16:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "16:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "16:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "16:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "16:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "17:00",
+    "availableLanes": "4x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "17:00",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "17:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "17:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "17:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "17:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "17:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "17:15",
+    "availableLanes": "4x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "17:15",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "17:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "17:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "17:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "17:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "17:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "17:30",
+    "availableLanes": "6x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "17:30",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "17:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "17:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "17:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "17:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "17:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "17:45",
+    "availableLanes": "6x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "17:45",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "17:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "17:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "17:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "17:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "17:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "18:00",
+    "availableLanes": "8x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "18:00",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "18:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "18:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "18:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "18:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "18:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "18:15",
+    "availableLanes": "8x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "18:15",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "18:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "18:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "18:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "18:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "18:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "18:30",
+    "availableLanes": "8x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "18:30",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "18:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "18:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "18:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "18:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "18:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "18:45",
+    "availableLanes": "8x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "18:45",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "18:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "18:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "18:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "18:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "18:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "19:00",
+    "availableLanes": "8x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "19:00",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "19:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "19:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "19:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "19:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "19:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "19:15",
+    "availableLanes": "8x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "19:15",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "19:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "19:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "19:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "19:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "19:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "19:30",
+    "availableLanes": "8x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "19:30",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "19:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "19:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "19:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "19:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "19:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "19:45",
+    "availableLanes": "8x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "19:45",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "19:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "19:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "19:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "19:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "19:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "20:00",
+    "availableLanes": "18x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "20:00",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "20:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "20:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "20:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "20:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "20:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "20:15",
+    "availableLanes": "18x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "20:15",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "20:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "20:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "20:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "20:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "20:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "20:30",
+    "availableLanes": "18x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "20:30",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "20:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "20:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "20:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "20:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "20:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "20:45",
+    "availableLanes": "18x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "20:45",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "20:45",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "20:45",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "20:45",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "20:45",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "20:45",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "21:00",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "21:00",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "21:00",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "21:00",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "21:00",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "21:00",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "21:00",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "21:15",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "21:15",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "21:15",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "21:15",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "21:15",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "21:15",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "21:15",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "21:30",
+    "availableLanes": "20x25m",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "21:30",
+    "availableLanes": "0",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "21:30",
+    "availableLanes": "0",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "21:30",
+    "availableLanes": "0",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "21:30",
+    "availableLanes": "0",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "21:30",
+    "availableLanes": "0",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "21:30",
+    "availableLanes": "9x50m, 1x25m i wypł",
+    "date": "20.12.2026",
+    "totalLanes": 10,
+    "laneLength": "25m / 50m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "21:45",
+    "availableLanes": "Czas wyjścia z wody i sauny",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "21:45",
+    "availableLanes": "Czas wyjścia z wody i sauny",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "21:45",
+    "availableLanes": "Czas wyjścia z wody i sauny",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "21:45",
+    "availableLanes": "Czas wyjścia z wody i sauny",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "21:45",
+    "availableLanes": "Czas wyjścia z wody i sauny",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "21:45",
+    "availableLanes": "Czas wyjścia z wody i sauny",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "21:45",
+    "availableLanes": "Czas wyjścia z wody i sauny",
+    "date": "20.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "22:00",
+    "availableLanes": "Koniec pracy pływalni",
+    "date": "14.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Wtorek",
+    "time": "22:00",
+    "availableLanes": "Koniec pracy pływalni",
+    "date": "15.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Środa",
+    "time": "22:00",
+    "availableLanes": "Koniec pracy pływalni",
+    "date": "16.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "22:00",
+    "availableLanes": "Koniec pracy pływalni",
+    "date": "17.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Piątek",
+    "time": "22:00",
+    "availableLanes": "Koniec pracy pływalni",
+    "date": "18.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Sobota",
+    "time": "22:00",
+    "availableLanes": "Koniec pracy pływalni",
+    "date": "19.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
+   },
+   {
+    "day": "Niedziela",
+    "time": "22:00",
+    "availableLanes": "Koniec pracy pływalni",
+    "date": "20.12.2026",
+    "totalLanes": 20,
+    "laneLength": "25m"
    }
   ],
   "weekRange": "07.12.2026 – 13.12.2026",
@@ -11042,9 +14570,11 @@
    "Sobota": "12.12.2026",
    "Niedziela": "13.12.2026"
   },
-  "lastUpdated": "2026-12-10T05:43:18.510433+00:00",
-  "lastUpdatedPl": "10.12.2026, 06:43",
-  "sourcePdf": "Harmonogram_Olimpijczyk_latest.pdf"
+  "lastUpdated": "2026-12-10T18:16:51.725301+00:00",
+  "lastUpdatedPl": "10.12.2026, 19:16",
+  "sourcePdf": "Harmonogram_Olimpijczyk_latest.pdf",
+  "upcomingSourcePdf": "olimpijczyk_next.pdf",
+  "upcomingWeekRange": "14.12.2026 – 20.12.2026"
  },
  {
   "name": "Neptun",
@@ -13490,8 +17020,8 @@
    "Sobota": "12.12.2026",
    "Niedziela": "13.12.2026"
   },
-  "lastUpdated": "2026-12-10T05:43:18.510433+00:00",
-  "lastUpdatedPl": "10.12.2026, 06:43",
+  "lastUpdated": "2026-12-10T18:16:51.725301+00:00",
+  "lastUpdatedPl": "10.12.2026, 19:16",
   "sourcePdf": "neptun.pdf"
  }
 ]
