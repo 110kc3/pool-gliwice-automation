@@ -2341,8 +2341,8 @@
    "Sobota": "12.12.2026",
    "Niedziela": "13.12.2026"
   },
-  "lastUpdated": "2026-12-11T07:37:26.135910+00:00",
-  "lastUpdatedPl": "11.12.2026, 08:37",
+  "lastUpdated": "2026-12-11T19:39:06.818945+00:00",
+  "lastUpdatedPl": "11.12.2026, 20:39",
   "sourcePdf": "mewa.pdf"
  },
  {
@@ -7495,8 +7495,8 @@
    "Sobota": "12.12.2026",
    "Niedziela": "13.12.2026"
   },
-  "lastUpdated": "2026-12-11T07:37:26.135910+00:00",
-  "lastUpdatedPl": "11.12.2026, 08:37",
+  "lastUpdated": "2026-12-11T19:39:06.818945+00:00",
+  "lastUpdatedPl": "11.12.2026, 20:39",
   "sourcePdf": "delfin.pdf",
   "upcomingWeekRange": "14.12.2026 – 20.12.2026"
  },
@@ -14570,8 +14570,8 @@
    "Sobota": "12.12.2026",
    "Niedziela": "13.12.2026"
   },
-  "lastUpdated": "2026-12-11T07:37:26.135910+00:00",
-  "lastUpdatedPl": "11.12.2026, 08:37",
+  "lastUpdated": "2026-12-11T19:39:06.818945+00:00",
+  "lastUpdatedPl": "11.12.2026, 20:39",
   "sourcePdf": "Harmonogram_Olimpijczyk_latest.pdf",
   "upcomingSourcePdf": "olimpijczyk_next.pdf",
   "upcomingWeekRange": "14.12.2026 – 20.12.2026"
@@ -17008,6 +17008,2436 @@
     "time": "21:30",
     "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
     "date": "13.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "7:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "7:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "7:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "7:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "7:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "7:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "7:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "7:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "7:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "7:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "7:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "7:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "7:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "7:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "7:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "7:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "7:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "7:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "7:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "7:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "8:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "8:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "8:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "8:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "8:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "8:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "8:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "8:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "8:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "8:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "8:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "8:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "8:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "8:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "8:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "8:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "8:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "8:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "8:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "8:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "8:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "8:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "8:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "8:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "8:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "8:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "8:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "8:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "9:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "9:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "9:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "9:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "9:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "9:00",
+    "availableLanes": "1x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "9:00",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "9:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "9:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "9:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "9:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "9:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "9:15",
+    "availableLanes": "1x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "9:15",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "9:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "9:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "9:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "9:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "9:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "9:30",
+    "availableLanes": "1x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "9:30",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "9:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "9:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "9:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "9:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "9:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "9:45",
+    "availableLanes": "1x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "9:45",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "10:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "10:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "10:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "10:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "10:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "10:00",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "10:00",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "10:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "10:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "10:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "10:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "10:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "10:15",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "10:15",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "10:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "10:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "10:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "10:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "10:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "10:30",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "10:30",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "10:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "10:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "10:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "10:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "10:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "10:45",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "10:45",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "11:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "11:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "11:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "11:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "11:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "11:00",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "11:00",
+    "availableLanes": "4x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "11:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "11:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "11:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "11:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "11:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "11:15",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "11:15",
+    "availableLanes": "4x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "11:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "11:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "11:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "11:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "11:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "11:30",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "11:30",
+    "availableLanes": "4x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "11:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "11:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "11:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "11:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "11:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "11:45",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "11:45",
+    "availableLanes": "4x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "12:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "12:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "12:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "12:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "12:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "12:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "12:00",
+    "availableLanes": "4x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "12:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "12:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "12:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "12:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "12:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "12:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "12:15",
+    "availableLanes": "4x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "12:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "12:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "12:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "12:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "12:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "12:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "12:30",
+    "availableLanes": "4x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "12:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "12:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "12:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "12:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "12:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "12:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "12:45",
+    "availableLanes": "4x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "13:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "13:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "13:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "13:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "13:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "13:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "13:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "13:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "13:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "13:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "13:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "13:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "13:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "13:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "13:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "13:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "13:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "13:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "13:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "13:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "13:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "13:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "13:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "13:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "13:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "13:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "13:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "13:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "14:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "14:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "14:00",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "14:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "14:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "14:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "14:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "14:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "14:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "14:15",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "14:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "14:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "14:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "14:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "14:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "14:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "14:30",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "14:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "14:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "14:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "14:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "14:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "14:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "14:45",
+    "availableLanes": "0 wolnych torów (rekreacyjny: zajęty)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "14:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "14:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "14:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "14:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "15:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "15:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "15:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "15:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "15:00",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "15:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "15:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "15:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "15:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "15:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "15:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "15:15",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "15:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "15:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "15:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "15:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "15:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "15:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "15:30",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "15:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "15:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "15:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "15:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "15:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "15:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "15:45",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "15:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "15:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "16:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "16:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "16:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "16:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "16:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "16:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "16:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "16:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "16:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "16:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "16:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "16:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "16:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "16:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "16:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "16:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "16:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "16:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "16:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "16:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "16:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "16:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "16:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "16:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "16:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "16:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "16:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "16:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "17:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "17:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "17:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "17:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "17:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "17:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "17:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "17:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "17:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "17:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "17:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "17:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "17:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "17:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "17:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "17:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "17:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "17:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "17:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "17:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "17:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "17:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "17:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "17:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "17:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "17:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "17:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "17:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "18:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "18:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "18:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "18:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "18:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "18:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "18:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "18:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "18:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "18:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "18:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "18:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "18:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "18:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "18:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "18:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "18:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "18:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "18:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "18:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "18:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "18:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "18:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "18:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "18:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "18:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "18:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "18:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "19:00",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "19:00",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "19:00",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "19:00",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "19:00",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "19:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "19:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "19:15",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "19:15",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "19:15",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "19:15",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "19:15",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "19:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "19:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "19:30",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "19:30",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "19:30",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "19:30",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "19:30",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "19:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "19:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "19:45",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "19:45",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "19:45",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "19:45",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "19:45",
+    "availableLanes": "2x25m wolne (rekreacyjny: 1/3 wolna)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "19:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "19:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "20:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "20:00",
+    "availableLanes": "4x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "20:00",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "20:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "20:00",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "20:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "20:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "20:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "20:15",
+    "availableLanes": "4x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "20:15",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "20:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "20:15",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "20:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "20:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "20:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "20:30",
+    "availableLanes": "4x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "20:30",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "20:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "20:30",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "20:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "20:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "20:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "20:45",
+    "availableLanes": "4x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "20:45",
+    "availableLanes": "2x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "20:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "20:45",
+    "availableLanes": "3x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "20:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "20:45",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "21:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "21:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "21:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "21:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "21:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "21:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "21:00",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "21:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "21:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "21:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "21:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "21:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "21:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "21:15",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
+   },
+   {
+    "day": "Poniedziałek",
+    "time": "21:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "14.12.2026"
+   },
+   {
+    "day": "Wtorek",
+    "time": "21:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "15.12.2026"
+   },
+   {
+    "day": "Środa",
+    "time": "21:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "16.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "21:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "17.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "21:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "18.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "21:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "19.12.2026"
+   },
+   {
+    "day": "Niedziela",
+    "time": "21:30",
+    "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
+    "date": "20.12.2026"
    }
   ],
   "weekRange": "07.12.2026 – 13.12.2026",
@@ -17020,8 +19450,10 @@
    "Sobota": "12.12.2026",
    "Niedziela": "13.12.2026"
   },
-  "lastUpdated": "2026-12-11T07:37:26.135910+00:00",
-  "lastUpdatedPl": "11.12.2026, 08:37",
-  "sourcePdf": "neptun.pdf"
+  "lastUpdated": "2026-12-11T19:39:06.818945+00:00",
+  "lastUpdatedPl": "11.12.2026, 20:39",
+  "sourcePdf": "neptun.pdf",
+  "upcomingSourcePdf": "neptun_next.pdf",
+  "upcomingWeekRange": "14.12.2026 – 20.12.2026"
  }
 ]
