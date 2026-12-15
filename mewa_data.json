@@ -242,49 +242,49 @@
     {
         "time": "11:00",
         "days": {
-            "Poniedziałek": "dostępna",
-            "Wtorek": null,
+            "Poniedziałek": "Nieczynne/ nauka pływania",
+            "Wtorek": "Nieczynne/ nauka pływania",
             "Środa": "Nieczynne/ nauka pływania",
             "Czwartek": "Nieczynne/ nauka pływania",
             "Piątek": "Nieczynne/ nauka pływania",
-            "Sobota": "Nieczynne/ nauka pływania",
-            "Niedziela": "III Tory zajęte"
+            "Sobota": "III Tory zajęte",
+            "Niedziela": "dostępna"
         }
     },
     {
         "time": "11:15",
         "days": {
-            "Poniedziałek": "dostępna",
-            "Wtorek": null,
+            "Poniedziałek": "Nieczynne/ nauka pływania",
+            "Wtorek": "Nieczynne/ nauka pływania",
             "Środa": "Nieczynne/ nauka pływania",
             "Czwartek": "Nieczynne/ nauka pływania",
             "Piątek": "Nieczynne/ nauka pływania",
-            "Sobota": "Nieczynne/ nauka pływania",
-            "Niedziela": "III Tory zajęte"
+            "Sobota": "III Tory zajęte",
+            "Niedziela": "dostępna"
         }
     },
     {
         "time": "11:30",
         "days": {
-            "Poniedziałek": "dostępna",
-            "Wtorek": null,
+            "Poniedziałek": "Nieczynne/ nauka pływania",
+            "Wtorek": "Nieczynne/ nauka pływania",
             "Środa": "Nieczynne/ nauka pływania",
             "Czwartek": "Nieczynne/ nauka pływania",
             "Piątek": "Nieczynne/ nauka pływania",
-            "Sobota": "Nieczynne/ nauka pływania",
-            "Niedziela": "III Tory zajęte"
+            "Sobota": "III Tory zajęte",
+            "Niedziela": "dostępna"
         }
     },
     {
         "time": "11:45",
         "days": {
-            "Poniedziałek": "dostępna",
-            "Wtorek": null,
+            "Poniedziałek": "Nieczynne/ nauka pływania",
+            "Wtorek": "Nieczynne/ nauka pływania",
             "Środa": "Nieczynne/ nauka pływania",
             "Czwartek": "Nieczynne/ nauka pływania",
             "Piątek": "Nieczynne/ nauka pływania",
-            "Sobota": "Nieczynne/ nauka pływania",
-            "Niedziela": "III Tory zajęte"
+            "Sobota": "III Tory zajęte",
+            "Niedziela": "dostępna"
         }
     },
     {
