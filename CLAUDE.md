@@ -1,6 +1,8 @@
-# CLAUDE.md
+# Repository instructions
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+AGENTS.md is canonical and CLAUDE.md must remain byte-identical.
+
+This file provides guidance to coding agents working in this repository.
 
 ## General Development Guidelines
 
