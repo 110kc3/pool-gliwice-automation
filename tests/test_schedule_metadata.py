@@ -14,6 +14,9 @@ from schedule_metadata import (dates_from_text, configurations_from_text, lane_c
     ('Harmonogram od 5 listopada 2026\nPoniedziałek Wtorek Środa\n11.11.26 r.', '09.11.2026'),
     ('Harmonogram od 30 marca do 5 kwietnia 2026', '30.03.2026'),
     ('Harmonogram od 28 grudnia do 3 stycznia 2027', '28.12.2026'),
+    ('Harmonogram od 28 grudnia 2026 roku do 3 stycznia 2027 roku', '28.12.2026'),
+    ('Harmonogram od 28 grudnia 2026 r. do 3 stycznia 2027 r.', '28.12.2026'),
+    ('Harmonogram od 28 grudnia 2026r. - 3 stycznia 2027r.', '28.12.2026'),
     ('Harmonogram 26.10.2026 – 01.11.2026', '26.10.2026'),
     ('Harmonogram dostępności niecki basenowej 16 - 22 listopada 2026', '16.11.2026'),
 ])
@@ -33,6 +36,12 @@ def test_open_ended_title_starts_on_its_first_valid_day():
     dates = dates_from_text('Harmonogram od 5 listopada 2026')
     assert list(dates) == ['Czwartek', 'Piątek', 'Sobota', 'Niedziela']
     assert dates['Czwartek'] == '05.11.2026'
+
+
+@pytest.mark.parametrize('year_word', ['', ' roku', ' r.'])
+def test_new_year_week_is_dated_not_open_ended(year_word):
+    title = f'Harmonogram od 28 grudnia 2026{year_word} do 3 stycznia 2027{year_word}'
+    assert open_ended_start_from_text(title) is None
 
 
 def test_each_pool_keeps_its_own_source_dates(tmp_path):

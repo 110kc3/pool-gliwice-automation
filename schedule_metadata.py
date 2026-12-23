@@ -38,7 +38,7 @@ def schedule_validity(text):
                 return monday, monday + dt.timedelta(days=6)
             return None
 
-        pattern = (rf"\b(\d{{1,2}})(?:\s+({MONTH_PATTERN}))?(?:\s+(\d{{4}}))?"
+        pattern = (rf"\b(\d{{1,2}})(?:\s+({MONTH_PATTERN}))?(?:\s+(\d{{4}})(?:\s*(?:roku\b|r\.))?)?"
                    rf"\s*(?:do|[-–—])\s*(\d{{1,2}})\s+({MONTH_PATTERN})\s+(\d{{4}})")
         ranges = re.findall(pattern, text)
         for d1, m1, y1, d2, m2, y2 in ranges:
