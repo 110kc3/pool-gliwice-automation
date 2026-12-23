@@ -1,6 +1,16 @@
 # Project Implementation & Review Summary
 
-## Current work — 2026-12-23
+## Current work — 2026-12-23 (mid-week replacement)
+
+Accepted scope: finding pool-gliwice-automation-b1, a new standing timetable that starts mid-week was ignored until its first day.
+
+1. Cause: the aggregator used an upcoming file only if it started after the last day of the current week.
+2. Fix: an upcoming timetable now replaces a standing one from its first day, also inside the current week, and covers the following week. After a dated week it is added from the next day.
+3. `tests/test_midweek_replacement.py` covers the cut week, the holiday closures on both sides of it and the unchanged next-week case. For the committed PDFs, old and new code give the same output for every day from 20 December to 2 January.
+
+Verification: 55 Python tests and the JavaScript suites pass. Check the [Actions runs](https://github.com/110kc3/pool-gliwice-automation/actions?query=branch%3Amaster) once at the next session.
+
+## Earlier on 2026-12-23 — holiday closures
 
 Accepted scope: stop recommending closed pools during the holidays (finding pool-gliwice-automation-1).
 

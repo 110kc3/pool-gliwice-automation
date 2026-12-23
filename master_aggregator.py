@@ -156,34 +156,37 @@ def build_pools(pool_name, file_path, pdf, last_updated_pl, last_updated_iso, da
                                           duty_hours_by_date or {}, is_standing_timetable)
     return pools
 
-def starts_after(later_dates, current_dates):
-    if not later_dates:
-        return False
-    if not current_dates:
-        return True
-    return min(map(parse_date, later_dates.values())) > max(map(parse_date, current_dates.values()))
+def parsed_dates(week):
+    return [parse_date(value) for value in week["dates"].values()]
 
-def later_weeks(pool, repeated, published, published_pdf_name):
-    published_week = next((week for week in published if starts_after(week["dates"], pool["dates"])), None)
-    cutoff = min(map(parse_date, published_week["dates"].values())) if published_week else None
-    weeks = []
-    for week in repeated:
-        dates = {day: value for day, value in week["dates"].items()
-                 if cutoff is None or parse_date(value) < cutoff}
-        if dates:
-            weeks.append((dates, week["schedule"], None))
-    if published_week:
-        weeks.append((published_week["dates"], published_week["schedule"], published_pdf_name))
-    return weeks
+def keep_dates(pool, is_kept):
+    dates = {day: value for day, value in pool["dates"].items() if is_kept(parse_date(value))}
+    kept = set(dates.values())
+    schedule = [entry for entry in pool["schedule"] if "date" not in entry or entry["date"] in kept]
+    return {**pool, "dates": dates, "weekRange": week_range(dates), "schedule": schedule}
+
+def replacement_weeks(pool, published, is_standing_timetable):
+    published = [week for week in published if week["dates"]]
+    if not pool["dates"]:
+        return published
+    if is_standing_timetable:
+        return [week for week in published if min(parsed_dates(week)) > min(parsed_dates(pool))]
+    last_printed_day = max(parsed_dates(pool))
+    trimmed = [keep_dates(week, lambda date: date > last_printed_day) for week in published]
+    return [week for week in trimmed if week["dates"]]
+
+def cut_at_replacement(weeks, replacements):
+    if not replacements:
+        return weeks
+    first_replaced_day = min(date for week in replacements for date in parsed_dates(week))
+    return [keep_dates(week, lambda date: date < first_replaced_day) for week in weeks]
 
 def append_later_weeks(pool, weeks):
     appended_dates = {}
-    for dates, schedule, pdf_name in weeks:
-        allowed = set(dates.values())
-        pool["schedule"].extend(entry for entry in schedule if entry.get("date") in allowed)
+    for week in weeks:
+        allowed = set(week["dates"].values())
+        pool["schedule"].extend(entry for entry in week["schedule"] if entry.get("date") in allowed)
         appended_dates.update(dict.fromkeys(allowed))
-        if pdf_name:
-            pool["upcomingSourcePdf"] = pdf_name
     if appended_dates:
         pool["upcomingWeekRange"] = week_range({value: value for value in appended_dates})
 
@@ -191,6 +194,13 @@ def open_ended_weeks(start, today):
     anchor = max(start, today)
     return (week_dates(anchor, valid_from=start),
             week_dates(anchor + datetime.timedelta(days=7), valid_from=start))
+
+def published_weeks(standing_start, today):
+    if standing_start is None:
+        return [None]
+    first_week, following_week = open_ended_weeks(standing_start, today)
+    end_of_current_week = today + datetime.timedelta(days=6 - today.weekday())
+    return [first_week, following_week] if standing_start <= end_of_current_week else [first_week]
 
 def warsaw_today():
     return datetime.datetime.now(ZoneInfo("Europe/Warsaw")).date()
@@ -213,14 +223,21 @@ def aggregate_data(file_paths, output_path, today=None, duty_hours_by_date=None)
 
         upcoming_data = directory / f"{pool_name}_next_data.json"
         upcoming_source = upcoming_pdf(pool_name, directory)
-        published = (build_pools(pool_name, upcoming_data, upcoming_source, *stamps,
-                                 duty_hours_by_date=duty_hours_by_date)
-                     if upcoming_data.exists() and upcoming_source.exists() else [])
+        published = []
+        if upcoming_data.exists() and upcoming_source.exists():
+            for dates in published_weeks(open_ended_start(upcoming_source), today):
+                published += build_pools(pool_name, upcoming_data, upcoming_source, *stamps, dates=dates,
+                                         duty_hours_by_date=duty_hours_by_date)
         repeated = build_pools(pool_name, file_path, pdf, *stamps, dates=following_week,
                                 duty_hours_by_date=duty_hours_by_date) if standing_start else []
 
         for pool in pools:
-            append_later_weeks(pool, later_weeks(pool, repeated, published, upcoming_source.name))
+            replacements = replacement_weeks(pool, published, standing_start is not None)
+            current, *remaining = cut_at_replacement([pool, *repeated], replacements)
+            pool.update(current)
+            append_later_weeks(pool, remaining + replacements)
+            if replacements:
+                pool["upcomingSourcePdf"] = upcoming_source.name
             ranges = [r for r in (pool["weekRange"], pool.get("upcomingWeekRange")) if r]
             print(f"{pool['name']}: {', '.join(ranges) or 'unknown dates'}")
         transformed.extend(pools)
