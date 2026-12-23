@@ -435,7 +435,7 @@
         "time": "16:00",
         "days": {
             "Poniedziałek": "4x25m wolne (rekreacyjny: wolny)",
-            "Wtorek": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -447,7 +447,7 @@
         "time": "16:15",
         "days": {
             "Poniedziałek": "4x25m wolne (rekreacyjny: wolny)",
-            "Wtorek": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -459,7 +459,7 @@
         "time": "16:30",
         "days": {
             "Poniedziałek": "4x25m wolne (rekreacyjny: wolny)",
-            "Wtorek": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -471,7 +471,7 @@
         "time": "16:45",
         "days": {
             "Poniedziałek": "4x25m wolne (rekreacyjny: wolny)",
-            "Wtorek": "3x25m wolne (rekreacyjny: 1/3 wolna)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -483,7 +483,7 @@
         "time": "17:00",
         "days": {
             "Poniedziałek": "3x25m wolne (rekreacyjny: 1/3 wolna)",
-            "Wtorek": "3x25m wolne (rekreacyjny: wolny)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -495,7 +495,7 @@
         "time": "17:15",
         "days": {
             "Poniedziałek": "3x25m wolne (rekreacyjny: 1/3 wolna)",
-            "Wtorek": "3x25m wolne (rekreacyjny: wolny)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -507,7 +507,7 @@
         "time": "17:30",
         "days": {
             "Poniedziałek": "3x25m wolne (rekreacyjny: 1/3 wolna)",
-            "Wtorek": "3x25m wolne (rekreacyjny: wolny)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -519,7 +519,7 @@
         "time": "17:45",
         "days": {
             "Poniedziałek": "3x25m wolne (rekreacyjny: 1/3 wolna)",
-            "Wtorek": "3x25m wolne (rekreacyjny: wolny)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -531,7 +531,7 @@
         "time": "18:00",
         "days": {
             "Poniedziałek": "3x25m wolne (rekreacyjny: 1/3 wolna)",
-            "Wtorek": "3x25m wolne (rekreacyjny: wolny)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -543,7 +543,7 @@
         "time": "18:15",
         "days": {
             "Poniedziałek": "3x25m wolne (rekreacyjny: 1/3 wolna)",
-            "Wtorek": "3x25m wolne (rekreacyjny: wolny)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -555,7 +555,7 @@
         "time": "18:30",
         "days": {
             "Poniedziałek": "3x25m wolne (rekreacyjny: 1/3 wolna)",
-            "Wtorek": "3x25m wolne (rekreacyjny: wolny)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -567,7 +567,7 @@
         "time": "18:45",
         "days": {
             "Poniedziałek": "3x25m wolne (rekreacyjny: 1/3 wolna)",
-            "Wtorek": "3x25m wolne (rekreacyjny: wolny)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -579,7 +579,7 @@
         "time": "19:00",
         "days": {
             "Poniedziałek": "5x25m wolne (rekreacyjny: wolny)",
-            "Wtorek": "2x25m wolne (rekreacyjny: wolny)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -591,7 +591,7 @@
         "time": "19:15",
         "days": {
             "Poniedziałek": "5x25m wolne (rekreacyjny: wolny)",
-            "Wtorek": "2x25m wolne (rekreacyjny: wolny)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -603,7 +603,7 @@
         "time": "19:30",
         "days": {
             "Poniedziałek": "5x25m wolne (rekreacyjny: wolny)",
-            "Wtorek": "2x25m wolne (rekreacyjny: wolny)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
@@ -615,7 +615,7 @@
         "time": "19:45",
         "days": {
             "Poniedziałek": "5x25m wolne (rekreacyjny: wolny)",
-            "Wtorek": "2x25m wolne (rekreacyjny: wolny)",
+            "Wtorek": "5x25m wolne (rekreacyjny: wolny)",
             "Środa": "5x25m wolne (rekreacyjny: wolny)",
             "Czwartek": null,
             "Piątek": null,
