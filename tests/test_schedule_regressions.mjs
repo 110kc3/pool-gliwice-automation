@@ -4,7 +4,7 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const { aggregateHourlySlots, filterAndRankSlots, getFreeLanesDetail, getLiveSummary,
     getPoolClock, getSlotCalendarDates, buildGoogleCalendarUrl, getUpcomingDates,
-    mergeConsecutiveEntries } = require('../script.js');
+    mergeConsecutiveEntries, validatePoolData } = require('../script.js');
 const now = new Date('2026-11-09T00:00:00+01:00');
 const dates = { 'Poniedziałek': '09.11.2026', 'Czwartek': '12.11.2026', 'Piątek': '13.11.2026' };
 const row = (time, availableLanes = 'dostępna', day = 'Poniedziałek', extra = {}) => ({ time, availableLanes, day, ...extra });
@@ -139,4 +139,33 @@ test('timetable rows merge only adjacent identical entries of the same date', ()
         ['09.11.2026', '09:00 – 09:15', 'dostępna'], ['12.11.2026', '08:00 – 08:15', 'dostępna'],
         ['16.11.2026', '08:00 – 08:15', 'dostępna']
     ]);
+});
+
+test('published data never recommends a pool outside its duty hours on a closure date', () => {
+    const { dutyHoursByDate } = require('../closures.json');
+    const { pools } = validatePoolData(require('../data.json'));
+    for (const [date, dutyHours] of Object.entries(dutyHoursByDate)) {
+        const [day, month, year] = date.split('.');
+        const midnight = new Date(`${year}-${month}-${day}T00:00:00+01:00`);
+        for (const duration of [1, 2, 3]) {
+            for (const slot of rank(pools, { now: midnight, date, duration })) {
+                assert.ok(dutyHours[slot.poolName], `${slot.poolName} is closed on ${date}`);
+                const [opens, closes] = dutyHours[slot.poolName].split(' – ').map(time => parseInt(time, 10));
+                assert.ok(slot.hour >= opens && slot.endHour <= closes, `${slot.poolName} ${date} ${slot.timeLabel}`);
+            }
+        }
+    }
+});
+
+test('duty hours without a published lane count are shown as unknown and not recommended', () => {
+    const date = '26.12.2026';
+    const now = new Date('2026-12-26T15:00:00+01:00');
+    const pools = [{ name: 'Delfin', dates: { 'Sobota': date }, schedule: [
+        row('06:00 – 14:00', 'Pływalnia nieczynna', 'Sobota', { date }),
+        row('14:00 – 22:00', 'Dyżur świąteczny – brak danych o wolnych torach', 'Sobota', { date, lanesUnknown: true })
+    ] }];
+    assert.equal(rank(pools, { now }).length, 0);
+    assert.equal(getLiveSummary(pools, aggregateHourlySlots(pools), now).statuses[0].status, 'unknown');
+    const beforeDuty = new Date('2026-12-26T10:00:00+01:00');
+    assert.equal(getLiveSummary(pools, aggregateHourlySlots(pools), beforeDuty).statuses[0].status, 'closed');
 });

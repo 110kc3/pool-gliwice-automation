@@ -6,6 +6,7 @@ from collections import defaultdict
 import numpy as np
 from zoneinfo import ZoneInfo
 from pathlib import Path
+from closures import apply_closures, load_closures
 from schedule_metadata import (read_metadata, source_pdf, upcoming_pdf, lane_configuration,
                                open_ended_start, week_dates)
 
@@ -133,12 +134,13 @@ def week_range(dates):
     values = sorted(set(dates.values()), key=parse_date)
     return f"{values[0]} – {values[-1]}" if values else None
 
-def build_pools(pool_name, file_path, pdf, last_updated_pl, last_updated_iso, dates=None):
+def build_pools(pool_name, file_path, pdf, last_updated_pl, last_updated_iso, dates=None, duty_hours_by_date=None):
     with open(file_path, encoding="utf-8") as f:
         raw = json.load(f)
     entries = raw if isinstance(raw, list) else [raw]
     entries = [dict(entry, name=pool_name.capitalize()) for entry in entries if isinstance(entry, dict)]
     source_dates, configurations = read_metadata(pdf)
+    is_standing_timetable = dates is not None or open_ended_start(pdf) is not None
     dates = source_dates if dates is None else dates
     pools = transform_data(entries, dates, last_updated_pl, last_updated_iso)
     for pool in pools:
@@ -150,6 +152,8 @@ def build_pools(pool_name, file_path, pdf, last_updated_pl, last_updated_iso, da
                 config = configurations.get(entry["day"])
                 if config:
                     entry.update(lane_configuration(entry["availableLanes"], config))
+        pool["schedule"] = apply_closures(pool["name"], pool["schedule"], dates.values(),
+                                          duty_hours_by_date or {}, is_standing_timetable)
     return pools
 
 def starts_after(later_dates, current_dates):
@@ -191,7 +195,7 @@ def open_ended_weeks(start, today):
 def warsaw_today():
     return datetime.datetime.now(ZoneInfo("Europe/Warsaw")).date()
 
-def aggregate_data(file_paths, output_path, today=None):
+def aggregate_data(file_paths, output_path, today=None, duty_hours_by_date=None):
     transformed = []
     today = today or warsaw_today()
     now_utc = datetime.datetime.now(datetime.timezone.utc)
@@ -204,13 +208,16 @@ def aggregate_data(file_paths, output_path, today=None):
         pdf = source_pdf(pool_name, directory)
         standing_start = open_ended_start(pdf)
         this_week, following_week = open_ended_weeks(standing_start, today) if standing_start else (None, None)
-        pools = build_pools(pool_name, file_path, pdf, *stamps, dates=this_week)
+        pools = build_pools(pool_name, file_path, pdf, *stamps, dates=this_week,
+                            duty_hours_by_date=duty_hours_by_date)
 
         upcoming_data = directory / f"{pool_name}_next_data.json"
         upcoming_source = upcoming_pdf(pool_name, directory)
-        published = (build_pools(pool_name, upcoming_data, upcoming_source, *stamps)
+        published = (build_pools(pool_name, upcoming_data, upcoming_source, *stamps,
+                                 duty_hours_by_date=duty_hours_by_date)
                      if upcoming_data.exists() and upcoming_source.exists() else [])
-        repeated = build_pools(pool_name, file_path, pdf, *stamps, dates=following_week) if standing_start else []
+        repeated = build_pools(pool_name, file_path, pdf, *stamps, dates=following_week,
+                                duty_hours_by_date=duty_hours_by_date) if standing_start else []
 
         for pool in pools:
             append_later_weeks(pool, later_weeks(pool, repeated, published, upcoming_source.name))
@@ -232,4 +239,4 @@ if __name__ == "__main__":
         "olimpijczyk": "olimpijczyk_data.json",
         "neptun": "neptun_data.json"
     }
-    aggregate_data(files, "data.json")
+    aggregate_data(files, "data.json", duty_hours_by_date=load_closures("closures.json"))

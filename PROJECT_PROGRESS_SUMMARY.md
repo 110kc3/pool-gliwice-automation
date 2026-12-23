@@ -1,6 +1,17 @@
 # Project Implementation & Review Summary
 
-## Current work — 2026-11-15
+## Current work — 2026-12-23
+
+Accepted scope: stop recommending closed pools during the holidays (finding pool-gliwice-automation-1).
+
+1. Cause: Delfin's standing timetable was repeated over 24, 25, 26 and 31 December and 1 January with no closure check.
+2. Fix: `closures.json` records the [operator's notice of 23 December](https://sport.gliwice.eu/aktualnosci/sport/czasowe-zamkniecia-obiektow-sportowych-w-okresie-swiateczno-noworocznym), and the aggregator applies it over every timetable. All four pools are closed on 24, 25 and 31 December and 1 January.
+3. Duty days: the notice says that two pools are on duty, Delfin on 26 December 14:00–22:00 and Mewa on 6 January 10:00–22:00. The other pools are treated as closed on those days. The notice does not state this in separate words; the Olimpijczyk and Neptun timetables for 26 December agree with it.
+4. The notice gives no lane counts for duty hours, so these hours are shown as unknown and are not recommended until the operator publishes a dated timetable.
+
+Verification: 49 Python tests and 45 JavaScript tests pass. The published-data test fails on the previous `data.json`. Push and deployment verification are pending: check the [Actions runs](https://github.com/110kc3/pool-gliwice-automation/actions?query=branch%3Amaster) once at the next session.
+
+## Previous work — 2026-11-15
 
 Accepted scope: find out why no new schedules appeared, trim the amount of text on the page, push.
 

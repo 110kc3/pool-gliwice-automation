@@ -995,7 +995,7 @@ function initApp(rawData) {
             if (state.schedulePool !== 'all' && pool.name !== state.schedulePool) return;
 
             const poolSchedule = pool.schedule
-                .filter(entry => !classifyAvailability(entry.availableLanes).noise)
+                .filter(entry => entry.lanesUnknown || !classifyAvailability(entry.availableLanes).noise)
                 .filter(entry => state.scheduleDay === 'all' || entry.day === state.scheduleDay)
                 .filter(entry => {
                     if (!state.searchQuery) return true;

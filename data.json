@@ -2365,8 +2365,8 @@
    "Sobota": "19.12.2026",
    "Niedziela": "20.12.2026"
   },
-  "lastUpdated": "2026-12-23T10:05:42.563889+00:00",
-  "lastUpdatedPl": "23.12.2026, 11:05",
+  "lastUpdated": "2026-12-23T10:55:52.059329+00:00",
+  "lastUpdatedPl": "23.12.2026, 11:55",
   "sourcePdf": "mewa.pdf"
  },
  {
@@ -2391,24 +2391,6 @@
     "date": "23.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "06:00",
-    "availableLanes": "dostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "06:00",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "06:00",
-    "availableLanes": "Pływalnia czynna od 8:00",
-    "date": "26.12.2026"
-   },
-   {
     "day": "Poniedziałek",
     "time": "06:15",
     "availableLanes": "dostępna",
@@ -2425,18 +2407,6 @@
     "time": "06:15",
     "availableLanes": "dostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "06:15",
-    "availableLanes": "dostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "06:15",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
    },
    {
     "day": "Poniedziałek",
@@ -2457,18 +2427,6 @@
     "date": "23.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "06:30",
-    "availableLanes": "dostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "06:30",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
     "day": "Poniedziałek",
     "time": "06:45",
     "availableLanes": "dostępna",
@@ -2485,18 +2443,6 @@
     "time": "06:45",
     "availableLanes": "dostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "06:45",
-    "availableLanes": "dostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "06:45",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
    },
    {
     "day": "Poniedziałek",
@@ -2517,18 +2463,6 @@
     "date": "23.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "07:00",
-    "availableLanes": "dostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "07:00",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
     "day": "Poniedziałek",
     "time": "07:15",
     "availableLanes": "dostępna",
@@ -2545,18 +2479,6 @@
     "time": "07:15",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "07:15",
-    "availableLanes": "dostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "07:15",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
    },
    {
     "day": "Poniedziałek",
@@ -2577,18 +2499,6 @@
     "date": "23.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "07:30",
-    "availableLanes": "dostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "07:30",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
     "day": "Poniedziałek",
     "time": "07:45",
     "availableLanes": "dostępna",
@@ -2607,18 +2517,6 @@
     "date": "23.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "07:45",
-    "availableLanes": "dostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "07:45",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
     "day": "Poniedziałek",
     "time": "08:00",
     "availableLanes": "dostępna",
@@ -2635,24 +2533,6 @@
     "time": "08:00",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "08:00",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "08:00",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "08:00",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -2679,24 +2559,6 @@
     "date": "23.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "08:15",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "08:15",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "08:15",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
-   },
-   {
     "day": "Niedziela",
     "time": "08:15",
     "availableLanes": "dostępna",
@@ -2721,24 +2583,6 @@
     "date": "23.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "08:30",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "08:30",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "08:30",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
-   },
-   {
     "day": "Niedziela",
     "time": "08:30",
     "availableLanes": "dostępna",
@@ -2761,24 +2605,6 @@
     "time": "08:45",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "08:45",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "08:45",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "08:45",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -2805,24 +2631,6 @@
     "date": "23.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "09:00",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "09:00",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "09:00",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
-   },
-   {
     "day": "Niedziela",
     "time": "09:00",
     "availableLanes": "dostępna",
@@ -2847,24 +2655,6 @@
     "date": "23.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "09:15",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "09:15",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "09:15",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
-   },
-   {
     "day": "Niedziela",
     "time": "09:15",
     "availableLanes": "dostępna",
@@ -2887,24 +2677,6 @@
     "time": "09:30",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "09:30",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "09:30",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "09:30",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -2929,24 +2701,6 @@
     "time": "09:45",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "09:45",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "09:45",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "09:45",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -2971,24 +2725,6 @@
     "time": "10:00",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "10:00",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "10:00",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "10:00",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3013,24 +2749,6 @@
     "time": "10:15",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "10:15",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "10:15",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "10:15",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3055,24 +2773,6 @@
     "time": "10:30",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "10:30",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "10:30",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "10:30",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3097,24 +2797,6 @@
     "time": "10:45",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "10:45",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "10:45",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "10:45",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3139,24 +2821,6 @@
     "time": "11:00",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "11:00",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "11:00",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "11:00",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3181,24 +2845,6 @@
     "time": "11:15",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "11:15",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "11:15",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "11:15",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3223,24 +2869,6 @@
     "time": "11:30",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "11:30",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "11:30",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "11:30",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3265,24 +2893,6 @@
     "time": "11:45",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "11:45",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "11:45",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "11:45",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3307,24 +2917,6 @@
     "time": "12:00",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "12:00",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "12:00",
-    "availableLanes": "niedostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "12:00",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3349,24 +2941,6 @@
     "time": "12:15",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "12:15",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "12:15",
-    "availableLanes": "niedostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "12:15",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3391,24 +2965,6 @@
     "time": "12:30",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "12:30",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "12:30",
-    "availableLanes": "niedostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "12:30",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3433,24 +2989,6 @@
     "time": "12:45",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "12:45",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "12:45",
-    "availableLanes": "niedostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "12:45",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3475,24 +3013,6 @@
     "time": "13:00",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "13:00",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "13:00",
-    "availableLanes": "niedostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "13:00",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3517,24 +3037,6 @@
     "time": "13:15",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "13:15",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "13:15",
-    "availableLanes": "niedostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "13:15",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3559,24 +3061,6 @@
     "time": "13:30",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "13:30",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "13:30",
-    "availableLanes": "niedostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "13:30",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3601,24 +3085,6 @@
     "time": "13:45",
     "availableLanes": "niedostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "13:45",
-    "availableLanes": "niedostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "13:45",
-    "availableLanes": "niedostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "13:45",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3643,24 +3109,6 @@
     "time": "14:00",
     "availableLanes": "dostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "14:00",
-    "availableLanes": "I tor zajęty",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "14:00",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "14:00",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3685,24 +3133,6 @@
     "time": "14:15",
     "availableLanes": "dostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "14:15",
-    "availableLanes": "I tor zajęty",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "14:15",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "14:15",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3727,24 +3157,6 @@
     "time": "14:30",
     "availableLanes": "dostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "14:30",
-    "availableLanes": "I tor zajęty",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "14:30",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "14:30",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3769,24 +3181,6 @@
     "time": "14:45",
     "availableLanes": "dostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "14:45",
-    "availableLanes": "I tor zajęty",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "14:45",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "14:45",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3811,24 +3205,6 @@
     "time": "15:00",
     "availableLanes": "dostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "15:00",
-    "availableLanes": "I tor zajęty",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "15:00",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "15:00",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3853,24 +3229,6 @@
     "time": "15:15",
     "availableLanes": "dostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "15:15",
-    "availableLanes": "I tor zajęty",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "15:15",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "15:15",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -3897,24 +3255,6 @@
     "date": "23.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "15:30",
-    "availableLanes": "I tor zajęty",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "15:30",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "15:30",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
-   },
-   {
     "day": "Niedziela",
     "time": "15:30",
     "availableLanes": "dostępna",
@@ -3939,24 +3279,6 @@
     "date": "23.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "15:45",
-    "availableLanes": "I tor zajęty",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "15:45",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "15:45",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
-   },
-   {
     "day": "Niedziela",
     "time": "15:45",
     "availableLanes": "dostępna",
@@ -3979,24 +3301,6 @@
     "time": "16:00",
     "availableLanes": "II tory zajęte",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "16:00",
-    "availableLanes": "I tor zajęty",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "16:00",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "16:00",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4021,24 +3325,6 @@
     "time": "16:15",
     "availableLanes": "II tory zajęte",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "16:15",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "16:15",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "16:15",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4063,24 +3349,6 @@
     "time": "16:30",
     "availableLanes": "II tory zajęte",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "16:30",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "16:30",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "16:30",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4105,24 +3373,6 @@
     "time": "16:45",
     "availableLanes": "II tory zajęte",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "16:45",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "16:45",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "16:45",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4147,24 +3397,6 @@
     "time": "17:00",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "17:00",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "17:00",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "17:00",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4189,24 +3421,6 @@
     "time": "17:15",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "17:15",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "17:15",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "17:15",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4231,24 +3445,6 @@
     "time": "17:30",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "17:30",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "17:30",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "17:30",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4273,24 +3469,6 @@
     "time": "17:45",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "17:45",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "17:45",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "17:45",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4315,24 +3493,6 @@
     "time": "18:00",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "18:00",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "18:00",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "18:00",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4357,24 +3517,6 @@
     "time": "18:15",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "18:15",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "18:15",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "18:15",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4399,24 +3541,6 @@
     "time": "18:30",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "18:30",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "18:30",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "18:30",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4441,24 +3565,6 @@
     "time": "18:45",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "18:45",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "18:45",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "18:45",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4483,24 +3589,6 @@
     "time": "19:00",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "19:00",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "19:00",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "19:00",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4525,24 +3613,6 @@
     "time": "19:15",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "19:15",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "19:15",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "19:15",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4567,24 +3637,6 @@
     "time": "19:30",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "19:30",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "19:30",
-    "availableLanes": "I tor zajęty",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "19:30",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4609,24 +3661,6 @@
     "time": "19:45",
     "availableLanes": "I tor zajęty",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "19:45",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "19:45",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "19:45",
-    "availableLanes": "I tor zajęty",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4651,24 +3685,6 @@
     "time": "20:00",
     "availableLanes": "II tory zajęte",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "20:00",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "20:00",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "20:00",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4693,24 +3709,6 @@
     "time": "20:15",
     "availableLanes": "II tory zajęte",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "20:15",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "20:15",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "20:15",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4735,24 +3733,6 @@
     "time": "20:30",
     "availableLanes": "II tory zajęte",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "20:30",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "20:30",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "20:30",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4777,24 +3757,6 @@
     "time": "20:45",
     "availableLanes": "II tory zajęte",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "20:45",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "20:45",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "20:45",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4819,24 +3781,6 @@
     "time": "21:00",
     "availableLanes": "dostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "21:00",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "21:00",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "21:00",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4861,24 +3805,6 @@
     "time": "21:15",
     "availableLanes": "dostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "21:15",
-    "availableLanes": "II tory zajęte",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "21:15",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "21:15",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4903,24 +3829,6 @@
     "time": "21:30",
     "availableLanes": "dostępna",
     "date": "23.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "21:30",
-    "availableLanes": "dostępna",
-    "date": "24.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "21:30",
-    "availableLanes": "dostępna",
-    "date": "25.12.2026"
-   },
-   {
-    "day": "Sobota",
-    "time": "21:30",
-    "availableLanes": "dostępna",
-    "date": "26.12.2026"
    },
    {
     "day": "Niedziela",
@@ -4941,6 +3849,31 @@
     "date": "21.12.2026"
    },
    {
+    "day": "Czwartek",
+    "time": "06:00 – 22:00",
+    "availableLanes": "Pływalnia nieczynna",
+    "date": "24.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "06:00 – 22:00",
+    "availableLanes": "Pływalnia nieczynna",
+    "date": "25.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "06:00 – 14:00",
+    "availableLanes": "Pływalnia nieczynna",
+    "date": "26.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "14:00 – 22:00",
+    "availableLanes": "Dyżur świąteczny – brak danych o wolnych torach",
+    "date": "26.12.2026",
+    "lanesUnknown": true
+   },
+   {
     "day": "Poniedziałek",
     "time": "06:00",
     "availableLanes": "dostępna",
@@ -4957,18 +3890,6 @@
     "time": "06:00",
     "availableLanes": "dostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "06:00",
-    "availableLanes": "dostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "06:00",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -4995,18 +3916,6 @@
     "date": "30.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "06:15",
-    "availableLanes": "dostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "06:15",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
-   },
-   {
     "day": "Poniedziałek",
     "time": "06:30",
     "availableLanes": "dostępna",
@@ -5025,18 +3934,6 @@
     "date": "30.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "06:30",
-    "availableLanes": "dostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "06:30",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
-   },
-   {
     "day": "Poniedziałek",
     "time": "06:45",
     "availableLanes": "dostępna",
@@ -5053,18 +3950,6 @@
     "time": "06:45",
     "availableLanes": "dostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "06:45",
-    "availableLanes": "dostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "06:45",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Poniedziałek",
@@ -5085,18 +3970,6 @@
     "date": "30.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "07:00",
-    "availableLanes": "dostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "07:00",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
-   },
-   {
     "day": "Poniedziałek",
     "time": "07:15",
     "availableLanes": "dostępna",
@@ -5113,18 +3986,6 @@
     "time": "07:15",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "07:15",
-    "availableLanes": "dostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "07:15",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Poniedziałek",
@@ -5145,18 +4006,6 @@
     "date": "30.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "07:30",
-    "availableLanes": "dostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "07:30",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
-   },
-   {
     "day": "Poniedziałek",
     "time": "07:45",
     "availableLanes": "dostępna",
@@ -5173,18 +4022,6 @@
     "time": "07:45",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "07:45",
-    "availableLanes": "dostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "07:45",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Poniedziałek",
@@ -5203,18 +4040,6 @@
     "time": "08:00",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "08:00",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "08:00",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5247,18 +4072,6 @@
     "date": "30.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "08:15",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "08:15",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
-   },
-   {
     "day": "Sobota",
     "time": "08:15",
     "availableLanes": "dostępna",
@@ -5287,18 +4100,6 @@
     "time": "08:30",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "08:30",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "08:30",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5331,18 +4132,6 @@
     "date": "30.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "08:45",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "08:45",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
-   },
-   {
     "day": "Sobota",
     "time": "08:45",
     "availableLanes": "dostępna",
@@ -5373,18 +4162,6 @@
     "date": "30.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "09:00",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "09:00",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
-   },
-   {
     "day": "Sobota",
     "time": "09:00",
     "availableLanes": "dostępna",
@@ -5413,18 +4190,6 @@
     "time": "09:15",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "09:15",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "09:15",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5455,18 +4220,6 @@
     "time": "09:30",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "09:30",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "09:30",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5497,18 +4250,6 @@
     "time": "09:45",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "09:45",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "09:45",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5539,18 +4280,6 @@
     "time": "10:00",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "10:00",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "10:00",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5581,18 +4310,6 @@
     "time": "10:15",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "10:15",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "10:15",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5623,18 +4340,6 @@
     "time": "10:30",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "10:30",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "10:30",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5665,18 +4370,6 @@
     "time": "10:45",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "10:45",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "10:45",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5707,18 +4400,6 @@
     "time": "11:00",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "11:00",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "11:00",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5749,18 +4430,6 @@
     "time": "11:15",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "11:15",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "11:15",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5791,18 +4460,6 @@
     "time": "11:30",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "11:30",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "11:30",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5833,18 +4490,6 @@
     "time": "11:45",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "11:45",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "11:45",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5875,18 +4520,6 @@
     "time": "12:00",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "12:00",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "12:00",
-    "availableLanes": "niedostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5917,18 +4550,6 @@
     "time": "12:15",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "12:15",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "12:15",
-    "availableLanes": "niedostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -5959,18 +4580,6 @@
     "time": "12:30",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "12:30",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "12:30",
-    "availableLanes": "niedostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6001,18 +4610,6 @@
     "time": "12:45",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "12:45",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "12:45",
-    "availableLanes": "niedostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6043,18 +4640,6 @@
     "time": "13:00",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "13:00",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "13:00",
-    "availableLanes": "niedostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6085,18 +4670,6 @@
     "time": "13:15",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "13:15",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "13:15",
-    "availableLanes": "niedostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6127,18 +4700,6 @@
     "time": "13:30",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "13:30",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "13:30",
-    "availableLanes": "niedostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6169,18 +4730,6 @@
     "time": "13:45",
     "availableLanes": "niedostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "13:45",
-    "availableLanes": "niedostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "13:45",
-    "availableLanes": "niedostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6211,18 +4760,6 @@
     "time": "14:00",
     "availableLanes": "dostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "14:00",
-    "availableLanes": "I tor zajęty",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "14:00",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6253,18 +4790,6 @@
     "time": "14:15",
     "availableLanes": "dostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "14:15",
-    "availableLanes": "I tor zajęty",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "14:15",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6295,18 +4820,6 @@
     "time": "14:30",
     "availableLanes": "dostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "14:30",
-    "availableLanes": "I tor zajęty",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "14:30",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6337,18 +4850,6 @@
     "time": "14:45",
     "availableLanes": "dostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "14:45",
-    "availableLanes": "I tor zajęty",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "14:45",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6379,18 +4880,6 @@
     "time": "15:00",
     "availableLanes": "dostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "15:00",
-    "availableLanes": "I tor zajęty",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "15:00",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6421,18 +4910,6 @@
     "time": "15:15",
     "availableLanes": "dostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "15:15",
-    "availableLanes": "I tor zajęty",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "15:15",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6465,18 +4942,6 @@
     "date": "30.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "15:30",
-    "availableLanes": "I tor zajęty",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "15:30",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
-   },
-   {
     "day": "Sobota",
     "time": "15:30",
     "availableLanes": "I tor zajęty",
@@ -6507,18 +4972,6 @@
     "date": "30.12.2026"
    },
    {
-    "day": "Czwartek",
-    "time": "15:45",
-    "availableLanes": "I tor zajęty",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "15:45",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
-   },
-   {
     "day": "Sobota",
     "time": "15:45",
     "availableLanes": "I tor zajęty",
@@ -6547,18 +5000,6 @@
     "time": "16:00",
     "availableLanes": "II tory zajęte",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "16:00",
-    "availableLanes": "I tor zajęty",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "16:00",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6589,18 +5030,6 @@
     "time": "16:15",
     "availableLanes": "II tory zajęte",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "16:15",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "16:15",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6631,18 +5060,6 @@
     "time": "16:30",
     "availableLanes": "II tory zajęte",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "16:30",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "16:30",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6673,18 +5090,6 @@
     "time": "16:45",
     "availableLanes": "II tory zajęte",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "16:45",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "16:45",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6715,18 +5120,6 @@
     "time": "17:00",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "17:00",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "17:00",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6757,18 +5150,6 @@
     "time": "17:15",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "17:15",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "17:15",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6799,18 +5180,6 @@
     "time": "17:30",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "17:30",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "17:30",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6841,18 +5210,6 @@
     "time": "17:45",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "17:45",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "17:45",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6883,18 +5240,6 @@
     "time": "18:00",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "18:00",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "18:00",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6925,18 +5270,6 @@
     "time": "18:15",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "18:15",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "18:15",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -6967,18 +5300,6 @@
     "time": "18:30",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "18:30",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "18:30",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7009,18 +5330,6 @@
     "time": "18:45",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "18:45",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "18:45",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7051,18 +5360,6 @@
     "time": "19:00",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "19:00",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "19:00",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7093,18 +5390,6 @@
     "time": "19:15",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "19:15",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "19:15",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7135,18 +5420,6 @@
     "time": "19:30",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "19:30",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "19:30",
-    "availableLanes": "I tor zajęty",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7177,18 +5450,6 @@
     "time": "19:45",
     "availableLanes": "I tor zajęty",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "19:45",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "19:45",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7219,18 +5480,6 @@
     "time": "20:00",
     "availableLanes": "II tory zajęte",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "20:00",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "20:00",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7261,18 +5510,6 @@
     "time": "20:15",
     "availableLanes": "II tory zajęte",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "20:15",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "20:15",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7303,18 +5540,6 @@
     "time": "20:30",
     "availableLanes": "II tory zajęte",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "20:30",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "20:30",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7345,18 +5570,6 @@
     "time": "20:45",
     "availableLanes": "II tory zajęte",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "20:45",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "20:45",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7387,18 +5600,6 @@
     "time": "21:00",
     "availableLanes": "dostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "21:00",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "21:00",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7429,18 +5630,6 @@
     "time": "21:15",
     "availableLanes": "dostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "21:15",
-    "availableLanes": "II tory zajęte",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "21:15",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7471,18 +5660,6 @@
     "time": "21:30",
     "availableLanes": "dostępna",
     "date": "30.12.2026"
-   },
-   {
-    "day": "Czwartek",
-    "time": "21:30",
-    "availableLanes": "dostępna",
-    "date": "31.12.2026"
-   },
-   {
-    "day": "Piątek",
-    "time": "21:30",
-    "availableLanes": "dostępna",
-    "date": "01.01.2027"
    },
    {
     "day": "Sobota",
@@ -7507,6 +5684,18 @@
     "time": "22:00",
     "availableLanes": "Koniec pracy pływalni",
     "date": "28.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "06:00 – 22:00",
+    "availableLanes": "Pływalnia nieczynna",
+    "date": "31.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "06:00 – 22:00",
+    "availableLanes": "Pływalnia nieczynna",
+    "date": "01.01.2027"
    }
   ],
   "weekRange": "21.12.2026 – 27.12.2026",
@@ -7519,8 +5708,8 @@
    "Sobota": "26.12.2026",
    "Niedziela": "27.12.2026"
   },
-  "lastUpdated": "2026-12-23T10:05:42.563889+00:00",
-  "lastUpdatedPl": "23.12.2026, 11:05",
+  "lastUpdated": "2026-12-23T10:55:52.059329+00:00",
+  "lastUpdatedPl": "23.12.2026, 11:55",
   "sourcePdf": "delfin.pdf",
   "upcomingWeekRange": "28.12.2026 – 03.01.2027"
  },
@@ -9512,30 +7701,6 @@
     "laneLength": "25m"
    },
    {
-    "day": "Czwartek",
-    "time": "21:45",
-    "availableLanes": "Czas wyjścia z wody i sauny",
-    "date": "24.12.2026",
-    "totalLanes": 10,
-    "laneLength": "50m"
-   },
-   {
-    "day": "Piątek",
-    "time": "21:45",
-    "availableLanes": "Czas wyjścia z wody i sauny",
-    "date": "25.12.2026",
-    "totalLanes": 10,
-    "laneLength": "50m"
-   },
-   {
-    "day": "Sobota",
-    "time": "21:45",
-    "availableLanes": "Czas wyjścia z wody i sauny",
-    "date": "26.12.2026",
-    "totalLanes": 10,
-    "laneLength": "50m"
-   },
-   {
     "day": "Niedziela",
     "time": "21:45",
     "availableLanes": "Czas wyjścia z wody i sauny",
@@ -9568,36 +7733,30 @@
     "laneLength": "25m"
    },
    {
-    "day": "Czwartek",
-    "time": "22:00",
-    "availableLanes": "Koniec pracy pływalni",
-    "date": "24.12.2026",
-    "totalLanes": 10,
-    "laneLength": "50m"
-   },
-   {
-    "day": "Piątek",
-    "time": "22:00",
-    "availableLanes": "Koniec pracy pływalni",
-    "date": "25.12.2026",
-    "totalLanes": 10,
-    "laneLength": "50m"
-   },
-   {
-    "day": "Sobota",
-    "time": "22:00",
-    "availableLanes": "Koniec pracy pływalni",
-    "date": "26.12.2026",
-    "totalLanes": 10,
-    "laneLength": "50m"
-   },
-   {
     "day": "Niedziela",
     "time": "22:00",
     "availableLanes": "Koniec pracy pływalni",
     "date": "27.12.2026",
     "totalLanes": 10,
     "laneLength": "50m"
+   },
+   {
+    "day": "Czwartek",
+    "time": "06:00 – 22:00",
+    "availableLanes": "Pływalnia nieczynna",
+    "date": "24.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "06:00 – 22:00",
+    "availableLanes": "Pływalnia nieczynna",
+    "date": "25.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "06:00 – 22:00",
+    "availableLanes": "Pływalnia nieczynna",
+    "date": "26.12.2026"
    }
   ],
   "weekRange": "21.12.2026 – 27.12.2026",
@@ -9610,8 +7769,8 @@
    "Sobota": "26.12.2026",
    "Niedziela": "27.12.2026"
   },
-  "lastUpdated": "2026-12-23T10:05:42.563889+00:00",
-  "lastUpdatedPl": "23.12.2026, 11:05",
+  "lastUpdated": "2026-12-23T10:55:52.059329+00:00",
+  "lastUpdatedPl": "23.12.2026, 11:55",
   "sourcePdf": "Harmonogram_Olimpijczyk_latest.pdf"
  },
  {
@@ -11008,6 +9167,24 @@
     "time": "21:30",
     "availableLanes": "5x25m wolne (rekreacyjny: wolny)",
     "date": "27.12.2026"
+   },
+   {
+    "day": "Czwartek",
+    "time": "06:00 – 22:00",
+    "availableLanes": "Pływalnia nieczynna",
+    "date": "24.12.2026"
+   },
+   {
+    "day": "Piątek",
+    "time": "06:00 – 22:00",
+    "availableLanes": "Pływalnia nieczynna",
+    "date": "25.12.2026"
+   },
+   {
+    "day": "Sobota",
+    "time": "06:00 – 22:00",
+    "availableLanes": "Pływalnia nieczynna",
+    "date": "26.12.2026"
    }
   ],
   "weekRange": "21.12.2026 – 27.12.2026",
@@ -11020,8 +9197,8 @@
    "Sobota": "26.12.2026",
    "Niedziela": "27.12.2026"
   },
-  "lastUpdated": "2026-12-23T10:05:42.563889+00:00",
-  "lastUpdatedPl": "23.12.2026, 11:05",
+  "lastUpdated": "2026-12-23T10:55:52.059329+00:00",
+  "lastUpdatedPl": "23.12.2026, 11:55",
   "sourcePdf": "neptun.pdf"
  }
 ]

@@ -14,6 +14,8 @@ Live Application: https://110kc3.github.io/pool-gliwice-automation/
 
 Each pool keeps the dates printed in its own PDF. When the operator has already published the following week, it is fetched as `<pool>_next.pdf` and appended to that pool, so Sunday visitors can plan Monday. A timetable titled only with a start date stays valid until the operator replaces it. The page shows a rolling seven days from today, lists eight recommendations at a time, and merges identical quarter-hours in the source timetables into time ranges. Missing dates stay unknown, and expired timetables remain readable but are excluded from recommendations.
 
+Holiday closures and duty hours come from the operator's notice and are kept in `closures.json`. They override every timetable. If the lane count for duty hours is not published, the source timetable shows `?` and the hours are not recommended.
+
 ## Quick Start
 
 ```bash
