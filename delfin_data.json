@@ -5,8 +5,8 @@
             "Poniedziałek": "dostępna",
             "Wtorek": "dostępna",
             "Środa": "dostępna",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": "Pływalnia czynna od 8:00",
             "Niedziela": null
         }
@@ -17,8 +17,8 @@
             "Poniedziałek": "dostępna",
             "Wtorek": "dostępna",
             "Środa": "dostępna",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": null,
             "Niedziela": null
         }
@@ -29,8 +29,8 @@
             "Poniedziałek": "dostępna",
             "Wtorek": "dostępna",
             "Środa": "dostępna",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": null,
             "Niedziela": null
         }
@@ -41,8 +41,8 @@
             "Poniedziałek": "dostępna",
             "Wtorek": "dostępna",
             "Środa": "dostępna",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": null,
             "Niedziela": null
         }
@@ -53,8 +53,8 @@
             "Poniedziałek": "dostępna",
             "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": null,
             "Niedziela": null
         }
@@ -65,8 +65,8 @@
             "Poniedziałek": "dostępna",
             "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": null,
             "Niedziela": null
         }
@@ -77,8 +77,8 @@
             "Poniedziałek": "dostępna",
             "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": null,
             "Niedziela": null
         }
@@ -89,8 +89,8 @@
             "Poniedziałek": "dostępna",
             "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": null,
             "Niedziela": null
         }
@@ -99,10 +99,10 @@
         "time": "08:00",
         "days": {
             "Poniedziałek": "dostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "dostępna",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -111,10 +111,10 @@
         "time": "08:15",
         "days": {
             "Poniedziałek": "dostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "dostępna",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -123,10 +123,10 @@
         "time": "08:30",
         "days": {
             "Poniedziałek": "dostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "dostępna",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -135,10 +135,10 @@
         "time": "08:45",
         "days": {
             "Poniedziałek": "dostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "dostępna",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -146,11 +146,11 @@
     {
         "time": "09:00",
         "days": {
-            "Poniedziałek": "I tor zajęty",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "I tor zajęty",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -158,11 +158,11 @@
     {
         "time": "09:15",
         "days": {
-            "Poniedziałek": "I tor zajęty",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "I tor zajęty",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -170,276 +170,276 @@
     {
         "time": "09:30",
         "days": {
-            "Poniedziałek": "I tor zajęty",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "09:45",
         "days": {
-            "Poniedziałek": "I tor zajęty",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "10:00",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "10:15",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "10:30",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "10:45",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "11:00",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "11:15",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "11:30",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "11:45",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "12:00",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
             "Piątek": "niedostępna",
-            "Sobota": "I tor zajęty",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "12:15",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
             "Piątek": "niedostępna",
-            "Sobota": "I tor zajęty",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "12:30",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
             "Piątek": "niedostępna",
-            "Sobota": "I tor zajęty",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "12:45",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
             "Piątek": "niedostępna",
-            "Sobota": "I tor zajęty",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "13:00",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
             "Piątek": "niedostępna",
-            "Sobota": "I tor zajęty",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "13:15",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
             "Piątek": "niedostępna",
-            "Sobota": "I tor zajęty",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "13:30",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
             "Piątek": "niedostępna",
-            "Sobota": "I tor zajęty",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "13:45",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
-            "Środa": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
+            "Środa": "dostępna",
             "Czwartek": "niedostępna",
             "Piątek": "niedostępna",
-            "Sobota": "I tor zajęty",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "14:00",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
             "Środa": "dostępna",
-            "Czwartek": "I tor zajęty",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "14:15",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
             "Środa": "dostępna",
-            "Czwartek": "I tor zajęty",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "14:30",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
             "Środa": "dostępna",
-            "Czwartek": "I tor zajęty",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "14:45",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
             "Środa": "dostępna",
-            "Czwartek": "I tor zajęty",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
     {
         "time": "15:00",
         "days": {
-            "Poniedziałek": "niedostępna",
-            "Wtorek": "niedostępna",
+            "Poniedziałek": "dostępna",
+            "Wtorek": "dostępna",
             "Środa": "dostępna",
-            "Czwartek": "I tor zajęty",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -449,9 +449,9 @@
             "Poniedziałek": "dostępna",
             "Wtorek": "dostępna",
             "Środa": "dostępna",
-            "Czwartek": "I tor zajęty",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -459,11 +459,11 @@
         "time": "15:30",
         "days": {
             "Poniedziałek": "dostępna",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "dostępna",
-            "Czwartek": "I tor zajęty",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -471,11 +471,11 @@
         "time": "15:45",
         "days": {
             "Poniedziałek": "dostępna",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "dostępna",
-            "Czwartek": "I tor zajęty",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -483,11 +483,11 @@
         "time": "16:00",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
-            "Środa": "II   tory zajęte",
-            "Czwartek": "I tor zajęty",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Wtorek": "dostępna",
+            "Środa": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -495,11 +495,11 @@
         "time": "16:15",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
-            "Środa": "II   tory zajęte",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Wtorek": "dostępna",
+            "Środa": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -507,11 +507,11 @@
         "time": "16:30",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
-            "Środa": "II   tory zajęte",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Wtorek": "dostępna",
+            "Środa": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -519,11 +519,11 @@
         "time": "16:45",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
-            "Środa": "II   tory zajęte",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Wtorek": "dostępna",
+            "Środa": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -531,11 +531,11 @@
         "time": "17:00",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -543,11 +543,11 @@
         "time": "17:15",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -555,11 +555,11 @@
         "time": "17:30",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -567,11 +567,11 @@
         "time": "17:45",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -579,11 +579,11 @@
         "time": "18:00",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -591,11 +591,11 @@
         "time": "18:15",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -603,11 +603,11 @@
         "time": "18:30",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -615,11 +615,11 @@
         "time": "18:45",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -627,11 +627,11 @@
         "time": "19:00",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -639,11 +639,11 @@
         "time": "19:15",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -651,11 +651,11 @@
         "time": "19:30",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "dostępna",
             "Środa": "I tor zajęty",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "I tor zajęty",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -663,11 +663,11 @@
         "time": "19:45",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "I tor zajęty",
             "Środa": "I tor zajęty",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "dostępna",
-            "Sobota": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
+            "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
     },
@@ -675,10 +675,10 @@
         "time": "20:00",
         "days": {
             "Poniedziałek": "I tor zajęty",
-            "Wtorek": "II   tory zajęte",
-            "Środa": "II   tory zajęte",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "dostępna",
+            "Wtorek": "I tor zajęty",
+            "Środa": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -686,11 +686,11 @@
     {
         "time": "20:15",
         "days": {
-            "Poniedziałek": "II   tory zajęte",
-            "Wtorek": "II   tory zajęte",
-            "Środa": "II   tory zajęte",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "dostępna",
+            "Poniedziałek": "I tor zajęty",
+            "Wtorek": "I tor zajęty",
+            "Środa": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -698,11 +698,11 @@
     {
         "time": "20:30",
         "days": {
-            "Poniedziałek": "II   tory zajęte",
-            "Wtorek": "II   tory zajęte",
-            "Środa": "II   tory zajęte",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "dostępna",
+            "Poniedziałek": "I tor zajęty",
+            "Wtorek": "I tor zajęty",
+            "Środa": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -710,11 +710,11 @@
     {
         "time": "20:45",
         "days": {
-            "Poniedziałek": "II   tory zajęte",
-            "Wtorek": "II   tory zajęte",
-            "Środa": "II   tory zajęte",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "dostępna",
+            "Poniedziałek": "I tor zajęty",
+            "Wtorek": "I tor zajęty",
+            "Środa": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -722,11 +722,11 @@
     {
         "time": "21:00",
         "days": {
-            "Poniedziałek": "II   tory zajęte",
-            "Wtorek": "II   tory zajęte",
-            "Środa": "dostępna",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "dostępna",
+            "Poniedziałek": "I tor zajęty",
+            "Wtorek": "I tor zajęty",
+            "Środa": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -734,11 +734,11 @@
     {
         "time": "21:15",
         "days": {
-            "Poniedziałek": "II   tory zajęte",
-            "Wtorek": "II   tory zajęte",
-            "Środa": "dostępna",
-            "Czwartek": "II   tory zajęte",
-            "Piątek": "dostępna",
+            "Poniedziałek": "I tor zajęty",
+            "Wtorek": "I tor zajęty",
+            "Środa": "I tor zajęty",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
@@ -747,10 +747,10 @@
         "time": "21:30",
         "days": {
             "Poniedziałek": "dostępna",
-            "Wtorek": "II   tory zajęte",
+            "Wtorek": "I tor zajęty",
             "Środa": "dostępna",
-            "Czwartek": "dostępna",
-            "Piątek": "dostępna",
+            "Czwartek": "niedostępna",
+            "Piątek": "niedostępna",
             "Sobota": "dostępna",
             "Niedziela": "dostępna"
         }
