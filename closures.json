@@ -1,0 +1,12 @@
+{
+ "source": "https://sport.gliwice.eu/aktualnosci/sport/czasowe-zamkniecia-obiektow-sportowych-w-okresie-swiateczno-noworocznym",
+ "published": "23.12.2026",
+ "dutyHoursByDate": {
+  "24.12.2026": {},
+  "25.12.2026": {},
+  "26.12.2026": {"Delfin": "14:00 – 22:00"},
+  "31.12.2026": {},
+  "01.01.2027": {},
+  "06.01.2027": {"Mewa": "10:00 – 22:00"}
+ }
+}
